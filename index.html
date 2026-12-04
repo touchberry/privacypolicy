@@ -167,7 +167,7 @@
             <h1>Privacy Policy</h1>
             <p class="subtitle">Your privacy matters to us</p>
             <div class="last-updated">
-                <strong>Last updated:</strong> November 29, 2026
+                <strong>Last updated:</strong> December 4, 2026
             </div>
         </div>
 
@@ -188,8 +188,8 @@
                 <li><a href="#international">Transmission of Information to Other Countries</a></li>
                 <li><a href="#california">California Privacy Notice</a></li>
                 <li><a href="#eu">Information for European Union Residents</a></li>
-                <li><a href="#contact">Communicating with Us</a></li>
                 <li><a href="#updates">Updates to the Privacy Policy</a></li>
+                <li><a href="#contact">Communicating with Us</a></li>
             </ol>
         </div>
 
@@ -203,20 +203,12 @@
 
         <div class="section" id="power-sync">
             <h2>Power Sync and Google Health Data</h2>
-            <p>Power Sync lets you copy your Fitbit / Google Health data into Apple Health on the same device. When you connect your Google account, Power Sync reads these categories from the Google Health API, only the ones you allow:</p>
-            <ul>
-                <li><strong>Activity:</strong> steps, distance, floors and calories</li>
-                <li><strong>Health metrics:</strong> heart rate, weight, body fat and height</li>
-                <li><strong>Sleep:</strong> sleep sessions and stages</li>
-                <li><strong>Nutrition:</strong> food energy and water</li>
-                <li><strong>Settings:</strong> your list of paired devices and your time zone</li>
-            </ul>
-            <p><strong>How we use it.</strong> Power Sync uses this data only to write the same information into Apple Health on your iPhone. Syncing runs on your device, and your health readings are never uploaded to our servers or to anyone else.</p>
-            <p><strong>What stays on your iPhone.</strong> Health readings are held in memory only while a sync is running and are saved only to Apple Health. Power Sync also keeps, on your iPhone only: your Google sign-in tokens (in the iOS Keychain), your Fitbit user ID, the models of your paired devices, a history of recent syncs (time, result, number of records and error codes) and diagnostic logs (one file per day of use, at most seven files). The logs can include your Fitbit and Google Health user IDs and the permissions you granted, but never health readings, passwords or sign-in tokens.</p>
-            <p><strong>Sharing.</strong> We do not sell your Google Health data, and we never use it for advertising, credit decisions or research. Usage analytics (PostHog, Mixpanel and Google Firebase) receive sync and sign-in results, error codes and descriptions, and which permissions you granted; they never receive health readings or your Fitbit or Google account identifiers. If you choose Send Feedback, or send a sync error report, the email to us includes app and sync diagnostics (results, numbers of records and error codes, not health readings), and you can review or edit it before sending. In versions of Power Sync before 2.11, these emails also included your Fitbit user ID and the models of your paired devices.</p>
-            <p><strong>Security.</strong> Google sign-in tokens are stored in the iOS Keychain on your device, are sent only to Google, and are used only to read your data from Google.</p>
-            <p><strong>Retention and deletion.</strong> Settings &rarr; Logout revokes Power Sync's access at Google (version 2.11 and later) and removes your sign-in tokens, Fitbit user ID, device list and sync history from Power Sync. Power Sync keeps at most seven diagnostic log files and deletes the oldest as new ones are created; they are removed when you delete the app. If you delete the app without logging out, iOS may keep the sign-in tokens in the Keychain until you reinstall Power Sync, which clears them on first launch; Power Sync's access at Google stays in place until you remove it at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. None of your Google Health data, raw or aggregated, is stored on our servers. Support emails you send us are kept as described in <a href="#retention">How Long We Retain Personal Information</a>.</p>
-            <p><strong>Your control.</strong> You can disconnect at any time with Settings &rarr; Logout in Power Sync, or by removing Power Sync at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Data already written to Apple Health stays there until you delete it in the Health app (Browse &rarr; a data type &rarr; Show All Data &rarr; Edit &rarr; Delete, or Settings &rarr; Health &rarr; Data Access &amp; Devices &rarr; Power Sync &rarr; Delete All Data).</p>
+            <p>Power Sync copies your Fitbit / Google Health data into Apple Health on your iPhone. When you connect your Google account, Power Sync reads from the Google Health API only the categories you allow: activity (such as steps, distance and calories), health measurements (such as heart rate, weight and body fat), sleep, nutrition (such as food and water) and settings (such as your paired devices).</p>
+            <p><strong>How we use it.</strong> Power Sync uses this data only to write it into Apple Health on your iPhone. Syncing runs on your device. Your Google Health data is never sent to our servers, and Power Sync keeps no copy of your health readings of its own; they are saved only to Apple Health.</p>
+            <p><strong>What stays on your device.</strong> To work, and to help us troubleshoot, Power Sync keeps on your iPhone your sign-in tokens, basic account and device information, a history of recent syncs and diagnostic logs. None of these contain health readings, the logs never contain sign-in tokens, and older logs are deleted automatically.</p>
+            <p><strong>Sharing.</strong> We do not sell your Google Health data or use it for advertising, credit decisions, research or training AI models. Except as described here, we do not share it. Our analytics service providers receive app usage and diagnostic events, such as whether a sync or sign-in succeeded, error information and which permissions you granted. They never receive health readings or your Google or Fitbit account identifiers. If you email us from the app (Send Feedback or a sync error report), the email includes diagnostic information about the app and your recent syncs. Depending on the app version, it may also include identifiers such as your Fitbit user ID and device models. It never includes health readings, and you can review or edit it before sending.</p>
+            <p><strong>Security.</strong> Sign-in tokens are stored in the iOS Keychain on your device, are sent only to Google over encrypted connections, and are used only to read your data from Google.</p>
+            <p><strong>Retention and deletion.</strong> None of your Google Health data is stored on our servers. Logging out of Power Sync removes your sign-in tokens and account data from the app and, in current versions, revokes Power Sync's access at Google. You can also remove Power Sync's access at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>; do this if you delete the app without logging out. Data already written to Apple Health stays there until you delete it in the Health app. Support emails you send us are kept as described in <a href="#retention">How Long We Retain Personal Information</a>.</p>
             <div class="highlight-box">
                 <p>Power Sync's use of information received from Google Health API and/or Developer Tools will adhere to the <a href="https://developers.google.com/health/policies/health-api-developer-user-data-policy">Google Health API Developer and User Data Policy</a>, including the Limited Use requirements. Where this section conflicts with other sections of this Policy, this section governs for Google Health data.</p>
             </div>
@@ -358,7 +350,7 @@
         </div>
 
         <div class="section" id="updates">
-            <h2>15. Updates to the Privacy Policy</h2>
+            <h2>14. Updates to the Privacy Policy</h2>
             <p>We may update this Privacy Policy from time to time. Material changes will be communicated through a notice on our homepage. The date of last revision is listed at the top of this page.</p>
         </div>
 
